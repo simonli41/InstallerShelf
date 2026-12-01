@@ -2,6 +2,8 @@
 
 InstallerShelf 是一款 macOS 下载文件夹整理工具。它先列出候选安装包，再把当前勾选的项目移到 `~/Downloads/安装包归档`。首次归档时会创建归档文件夹。
 
+[GitHub Releases](https://github.com/simonli41/InstallerShelf/releases) 提供通用 App 压缩包。也可以按下文从源码构建。
+
 1. 打开 InstallerShelf，查看「待整理」列表。选中一行可在右侧查看识别依据，在行首可调整勾选。
 2. 点「归档 N 项」或按 **⇧⌘A**。左下角「打开归档」可直接在 Finder 查看。
 3. 要恢复时点「撤销本次」，或在「整理记录」中选择一批。在「已归档」的详情里也可恢复单个有记录的项目。
